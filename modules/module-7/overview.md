@@ -1,11 +1,11 @@
 # Module 7: Generative models and applications
 ## Theme
 
-Generative models and applications
+Generative [models](../../glossary.md#model) and applications
 
 ## Essential Question
 
-What distinguishes discriminative training from generative modeling?
+What distinguishes discriminative [training](../../glossary.md#training) from generative modeling?
 
 ## Professional Scenario
 
@@ -23,10 +23,10 @@ By the end of this module, students will be able to:
 ## Module Components
 
 - Book prose for conceptual framing and practitioner patterns.
-- Assignment notebook for the graded artifact: discriminative versus generative comparison.
+- Assignment [notebook](../../glossary.md#notebook) for the graded artifact: discriminative versus generative comparison.
 - Slides and narration for structured teaching.
 - Lab notebook for hands-on experimentation.
-- Rubric for grading technical correctness, evidence, tradeoffs, risk analysis, and communication.
+- Rubric for grading technical correctness, evidence, tradeoffs, [risk](../../glossary.md#risk) analysis, and communication.
 
 <!-- BEGIN COURSE EXPERIENCE REMEDIATION -->
 ## Use This Module in Order

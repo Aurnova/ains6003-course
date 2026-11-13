@@ -19,5 +19,6 @@ parse:
     - html_image
 sphinx:
   config:
+    myst_heading_anchors: 3
     html_title: AINS6003 Deep Learning & Neural Networks
     html_baseurl: https://ains6003.courses.castalia.institute/book/

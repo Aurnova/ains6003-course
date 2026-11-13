@@ -1,15 +1,15 @@
 # Module 8: GPU workflows, scale, and deployment
 ## Theme
 
-GPU workflows, scale, and deployment
+GPU workflows, scale, and [deployment](../../glossary.md#deployment)
 
 ## Essential Question
 
-How do practitioners move from notebook experiments to reproducible GPU training pipelines?
+How do practitioners move from [notebook](../../glossary.md#notebook) experiments to reproducible GPU [training](../../glossary.md#training) pipelines?
 
 ## Professional Scenario
 
-A prototype model is ready to leave a notebook, and the team needs a repeatable training job with accountable metrics and resource assumptions.
+A prototype [model](../../glossary.md#model) is ready to leave a notebook, and the team needs a repeatable training job with accountable metrics and resource assumptions.
 
 ## Learning Outcomes
 
@@ -26,7 +26,7 @@ By the end of this module, students will be able to:
 - Assignment notebook for the graded artifact: reproducible training workflow checklist.
 - Slides and narration for structured teaching.
 - Lab notebook for hands-on experimentation.
-- Rubric for grading technical correctness, evidence, tradeoffs, risk analysis, and communication.
+- Rubric for grading technical correctness, evidence, tradeoffs, [risk](../../glossary.md#risk) analysis, and communication.
 
 <!-- BEGIN COURSE EXPERIENCE REMEDIATION -->
 ## Use This Module in Order

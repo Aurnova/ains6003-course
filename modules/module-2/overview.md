@@ -9,7 +9,7 @@ How does the chain rule enable efficient learning in deep networks?
 
 ## Professional Scenario
 
-A research engineer needs to explain why a custom loss is not training and whether the issue is math, implementation, or scale.
+A research engineer needs to explain why a custom [loss](../../glossary.md#loss) is not [training](../../glossary.md#training) and whether the issue is math, implementation, or scale.
 
 ## Learning Outcomes
 
@@ -23,10 +23,10 @@ By the end of this module, students will be able to:
 ## Module Components
 
 - Book prose for conceptual framing and practitioner patterns.
-- Assignment notebook for the graded artifact: gradient trace and autograd check.
+- Assignment [notebook](../../glossary.md#notebook) for the graded artifact: [gradient](../../glossary.md#gradient) trace and autograd check.
 - Slides and narration for structured teaching.
 - Lab notebook for hands-on experimentation.
-- Rubric for grading technical correctness, evidence, tradeoffs, risk analysis, and communication.
+- Rubric for grading technical correctness, evidence, tradeoffs, [risk](../../glossary.md#risk) analysis, and communication.
 
 <!-- BEGIN COURSE EXPERIENCE REMEDIATION -->
 ## Use This Module in Order

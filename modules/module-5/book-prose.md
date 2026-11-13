@@ -2,7 +2,7 @@
 
 ## Sequence models: RNNs and LSTMs
 
-How do recurrent architectures model temporal structure and long-range dependencies?
+How do recurrent architectures [model](../../glossary.md#model) temporal structure and long-range dependencies?
 
 An operations group wants to forecast event sequences where order matters and recent context may not be sufficient. The point of this module is not to memorize an architecture name. It is to learn how a neural-network method earns its place in a workflow: what structure it assumes, what evidence shows it is behaving sensibly, and what failure modes must be addressed before anyone relies on it.
 
@@ -10,29 +10,29 @@ An operations group wants to forecast event sequences where order matters and re
 
 - sequence-to-one and sequence-to-sequence framing
 - hidden state and recurrence
-- vanishing gradients in long contexts
-- gates in LSTM and GRU cells
+- vanishing [gradients](../../glossary.md#gradient) in long contexts
+- gates in LSTM and GRU [cells](../../glossary.md#cell)
 - teacher forcing, masking, and padding
 
-Deep learning is empirical engineering built on mathematical constraints. A model is a composition of differentiable transformations, but the practical question is whether those transformations match the data, target, objective, and operating environment. Students should read every result in this module as a claim supported by evidence: tensor shapes, loss behavior, comparisons, diagnostics, and a clear statement of limits.
+Deep learning is empirical engineering built on mathematical constraints. A model is a composition of differentiable transformations, but the practical question is whether those transformations match the data, target, objective, and operating environment. Students should read every result in this module as a claim supported by evidence: tensor shapes, [loss](../../glossary.md#loss) behavior, comparisons, diagnostics, and a clear statement of limits.
 
 ## Practitioner Pattern
 
-- Define the alignment between inputs, timesteps, targets, and prediction horizon.
+- Define the alignment between [inputs](../../glossary.md#input), timesteps, targets, and prediction horizon.
 - Use padding and masks explicitly when sequences have different lengths.
-- Compare recurrent models with simpler baselines such as lag features or temporal convolutions.
+- Compare recurrent models with simpler [baselines](../../glossary.md#baseline) such as lag [features](../../glossary.md#feature) or temporal convolutions.
 - Diagnose whether performance comes from sequence order or from static shortcuts.
 
-These patterns are deliberately conservative. In professional work, a neural network is rarely persuasive because it is novel. It becomes persuasive when the team can reproduce the experiment, explain why the design matches the problem, compare it against a meaningful alternative, and define what would invalidate the recommendation.
+These patterns are deliberately conservative. In professional work, a [neural network](../../glossary.md#neural-network) is rarely persuasive because it is novel. It becomes persuasive when the team can reproduce the experiment, explain why the design matches the problem, compare it against a meaningful alternative, and define what would invalidate the recommendation.
 
 ## Failure Modes
 
 - Leaking future information through preprocessing windows.
 - Ignoring variable-length sequences and padding artifacts.
 - Assuming an LSTM solves all long-range dependency problems.
-- Evaluating only aggregate error when rare sequence patterns drive risk.
+- Evaluating only aggregate error when rare sequence patterns drive [risk](../../glossary.md#risk).
 
-Failure analysis is part of the technical work, not a separate ethics appendix. A model can be mathematically valid and still be unusable if the data are mismatched, the metric hides important errors, the compute assumptions are unrealistic, or the output will be interpreted outside its intended scope.
+Failure analysis is part of the technical work, not a separate ethics appendix. A model can be mathematically valid and still be unusable if the data are mismatched, the metric hides important errors, the compute assumptions are unrealistic, or the [output](../../glossary.md#output) will be interpreted outside its intended scope.
 
 ## Study Questions
 
@@ -47,7 +47,7 @@ Failure analysis is part of the technical work, not a separate ethics appendix. 
 
 Return to the professional situation for this module: An operations group wants to forecast event sequences where order matters and recent context may not be sufficient. The team should not begin by selecting the most sophisticated tool. First, rewrite the situation as a decision: **what must be decided, by whom, using which evidence, and under which constraints?** That sentence establishes the boundary of the analysis.
 
-Next, create an inspectable baseline. For this module, a useful baseline should make **sequence-to-one and sequence-to-sequence framing** visible rather than hiding it inside an unsupported conclusion. Preserve the starting data or case facts, record the initial result, and identify the assumption most likely to change the recommendation. Then make one controlled comparison using **hidden state and recurrence**. Holding the other conditions fixed is what lets a reviewer interpret the difference.
+Next, create an inspectable baseline. For this module, a useful baseline should make **sequence-to-one and sequence-to-sequence framing** visible rather than hiding it inside an unsupported conclusion. Preserve the starting data or case facts, record the initial result, and identify the assumption most likely to change the recommendation. Then make one controlled comparison using **hidden state and recurrence**. Holding the other [conditions](../../glossary.md#condition) fixed is what lets a reviewer interpret the difference.
 
 Finally, connect the evidence to action. Use **vanishing gradients in long contexts** to explain why the observed result matters in the scenario, then state a limitation. The appropriate conclusion is conditional: recommend a next step only if the evidence clears a named threshold or review gate. This pattern—decision, baseline, controlled comparison, limitation, next gate—is the same structure expected in the assignment and rubric.
 
@@ -57,8 +57,8 @@ Before continuing, be able to answer: What is the baseline? What single factor c
 
 ## Authoritative Reading Bridge
 
-- [PyTorch Tutorials](https://pytorch.org/tutorials/) — Official tutorials for tensors, autograd, models, training, and deployment.
+- [PyTorch Tutorials](https://pytorch.org/tutorials/) — Official tutorials for tensors, autograd, models, [training](../../glossary.md#training), and [deployment](../../glossary.md#deployment).
 - [Dive into Deep Learning](https://d2l.ai/) — Open, executable deep-learning textbook.
 
-Use one specific section, control, example, or definition from these sources to qualify the worked example above. The complete curated list and source-use expectations are in [Authoritative Readings and Resources](../../resources.md).
+Use one specific section, control, example, or definition from these sources to qualify the worked example above. The complete curated [list](../../glossary.md#list) and source-use expectations are in [Authoritative Readings and Resources](../../resources.md).
 <!-- END COURSE EXPERIENCE REMEDIATION -->

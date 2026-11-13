@@ -1,7 +1,7 @@
 # Module 3: Optimization, loss, and regularization
 ## Theme
 
-Optimization, loss, and regularization
+Optimization, [loss](../../glossary.md#loss), and regularization
 
 ## Essential Question
 
@@ -9,7 +9,7 @@ How do we train deep networks reliably when loss surfaces are non-convex and dat
 
 ## Professional Scenario
 
-A modeling team has a prototype that trains inconsistently and needs a defensible training configuration before scaling experiments.
+A modeling team has a prototype that trains inconsistently and needs a defensible [training](../../glossary.md#training) configuration before scaling experiments.
 
 ## Learning Outcomes
 
@@ -23,10 +23,10 @@ By the end of this module, students will be able to:
 ## Module Components
 
 - Book prose for conceptual framing and practitioner patterns.
-- Assignment notebook for the graded artifact: optimizer comparison memo using loss curves, accuracy, and regularization tradeoffs.
+- Assignment [notebook](../../glossary.md#notebook) for the graded artifact: optimizer comparison memo using loss curves, accuracy, and regularization tradeoffs.
 - Slides and narration for structured teaching.
 - Lab notebook for hands-on experimentation.
-- Rubric for grading technical correctness, evidence, tradeoffs, risk analysis, and communication.
+- Rubric for grading technical correctness, evidence, tradeoffs, [risk](../../glossary.md#risk) analysis, and communication.
 
 <!-- BEGIN COURSE EXPERIENCE REMEDIATION -->
 ## Use This Module in Order

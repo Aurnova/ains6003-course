@@ -1,7 +1,7 @@
 # Module 5: Sequence models: RNNs and LSTMs
 ## Theme
 
-Sequence models: RNNs and LSTMs
+Sequence [models](../../glossary.md#model): RNNs and LSTMs
 
 ## Essential Question
 
@@ -16,17 +16,17 @@ An operations group wants to forecast event sequences where order matters and re
 By the end of this module, students will be able to:
 
 - explain the core technical idea in precise neural-network vocabulary
-- connect architecture and training choices to the shape of the data and task
+- connect architecture and [training](../../glossary.md#training) choices to the shape of the data and task
 - run or interpret the module lab as reproducible evidence
 - identify limitations, failure modes, and next steps for a defensible experiment
 
 ## Module Components
 
 - Book prose for conceptual framing and practitioner patterns.
-- Assignment notebook for the graded artifact: sequence modeling design note.
+- Assignment [notebook](../../glossary.md#notebook) for the graded artifact: sequence modeling design note.
 - Slides and narration for structured teaching.
 - Lab notebook for hands-on experimentation.
-- Rubric for grading technical correctness, evidence, tradeoffs, risk analysis, and communication.
+- Rubric for grading technical correctness, evidence, tradeoffs, [risk](../../glossary.md#risk) analysis, and communication.
 
 <!-- BEGIN COURSE EXPERIENCE REMEDIATION -->
 ## Use This Module in Order
